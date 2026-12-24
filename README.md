@@ -10,7 +10,7 @@
 ---
  
 ## 🧠 About Me
- 
+2 YOE AI Engineer.
 I design, build and deploy **production AI systems**, from LLM integration and speech-to-text pipelines to the backend services that run them.
  
 - 🔭 **AI Engineer at [Thotron](#)** (Aug 2025 – present): Python AI services in FastAPI and Flask-RESTX, run from an ASP.NET Core backend on Azure and DigitalOcean
